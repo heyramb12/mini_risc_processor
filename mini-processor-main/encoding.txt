@@ -1,0 +1,92 @@
+# Instruction Encoding Scheme (Complete)
+
+## Assumptions
+1. We'll use a fixed 32-bit instruction format for simplicity.
+2. We'll divide instructions into different types based on their operands and functionality.
+3. We'll allocate 6 bits for the opcode, which allows for up to 64 unique instructions.
+4. Shift amount is either 0 or 1, requiring only 1 bit.
+
+## Instruction Types
+1. R-type: Register-to-register operations
+2. I-type: Immediate and memory operations
+3. J-type: Jump instructions
+
+## Encoding Format
+
+### R-type (Register-to-register)
+| Opcode (6 bits) | Rs (5 bits) | Rt (5 bits) | Rd (5 bits) | empty(5 bits) | Funct (6 bits) |
+|-----------------|-------------|-------------|-------------|---------------|----------------|
+
+- Opcode: Specifies the operation
+- Rs: Source register 1
+- Rt: Source register 2
+- Rd: Destination register
+- Funct: Additional function specifier
+
+### I-type (Immediate and memory operations)
+| Opcode (6 bits) | Rs (5 bits) | Rt (5 bits) | Immediate (16 bits) |
+|-----------------|-------------|-------------|---------------------|
+
+- Opcode: Specifies the operation
+- Rs: Source/base register
+- Rt: Target register (destination for load, source for store)
+- Immediate: 18-bit immediate value or address offset
+
+### J-type (Jump instructions)
+| Opcode (6 bits) | Address (26 bits) |
+|-----------------|-------------------|
+
+- Opcode: Specifies the jump operation
+- Address: 26-bit jump target address
+
+## Opcode Allocation
+- 000000: R-type instructions (use Funct field)
+- 000001-001111: I-type arithmetic/logic instructions
+    - 000001: ADDI
+    - 000010: SUBI
+    - 000011: ANDI
+    - 000100: ORI
+    - 000101: XORI
+    - 000110: NORI
+    - 000111: NOTI
+    - 001000: SLI
+    - 001001: SRLI
+    - 001010: SRAI
+    - 001011: INCI
+    - 001100: DECI
+    - 001101: SLTI
+    - 001110: SGTI
+    - 001111: LUI
+
+- 010000-011111: Load/Store instructions
+    - 010000: LD
+    - 010001: ST
+
+- 100000-101111: Branch instructions
+    - 100000: BR
+    - 100001: BMI
+    - 100010: BPL
+    - 100011: BZ
+    
+- 111110-111111: Special instructions
+    - 111110: HALT
+    - 111111: NOP
+
+## Function Field (for R-type instructions)
+- 000000: ADD
+- 000001: SUB
+- 000010: AND
+- 000011: OR
+- 000100: XOR
+- 000101: NOR
+- 000110: NOT
+- 000111: SL
+- 001000: SRL
+- 001001: SRA
+- 001010: INC
+- 001011: DEC
+- 001100: SLT
+- 001101: SGT
+- 001110: HAM
+- 001111: CMOV
+- 010000: MOVE

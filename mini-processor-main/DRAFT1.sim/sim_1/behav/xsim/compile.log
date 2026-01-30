@@ -1,0 +1,84 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/32bitmux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/5bitmux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux5bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/AND_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AND_OP
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/AND_OP_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AND_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module COMPLIMENT_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DEC_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/FIVE_BIT_ADDER.V" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FIVE_BIT_ADDER
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/FULLADDER.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FULLADDER
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/HAM_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module HAM_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module INC_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/LEFT_SHIT.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LSL_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/LUI.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LUI_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NOR_OP
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NOR_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/NOT_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NOT_OP
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/NOT_OP_32bits.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NOT_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/OR_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module OR_OP
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/OR_OP_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module OR_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSA_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RSA_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSL_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RSL_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SGT_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SLT_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SLT_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/SUB_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SUB_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/THREE_BIT_ADDER.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module THREE_BIT_ADDER
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/TWO_BIT_ADDER.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TWO_BIT_ADDER
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/XOR_OP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module XOR_OP
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/XOR_OP_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module XOR_OP_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ADD_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module carry_lookhead
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/comparator_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/ham.V" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module HAM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/new/hardwired_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/independent_register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module independent_register
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/mux2to1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2to1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/mux32bit3to1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux32bit3to1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/nextadd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module next_address_calculator
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/reg_bank.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/simulation_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module simulation_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sim_1/new/test_bench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module simulation_tb

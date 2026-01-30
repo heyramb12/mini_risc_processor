@@ -1,0 +1,41 @@
+module mux32bit(
+    input [31:0]in0,
+    input [31:0]in1,
+    input sel,
+    output [31:0]out
+);
+    //structurally implement
+    mux2to1 mux0(.in0(in0[0]),.in1(in1[0]),.sel(sel),.out(out[0]));
+    mux2to1 mux1(.in0(in0[1]),.in1(in1[1]),.sel(sel),.out(out[1]));
+    mux2to1 mux2(.in0(in0[2]),.in1(in1[2]),.sel(sel),.out(out[2]));
+    mux2to1 mux3(.in0(in0[3]),.in1(in1[3]),.sel(sel),.out(out[3]));
+    mux2to1 mux4(.in0(in0[4]),.in1(in1[4]),.sel(sel),.out(out[4]));
+    mux2to1 mux5(.in0(in0[5]),.in1(in1[5]),.sel(sel),.out(out[5]));
+    mux2to1 mux6(.in0(in0[6]),.in1(in1[6]),.sel(sel),.out(out[6]));
+    mux2to1 mux7(.in0(in0[7]),.in1(in1[7]),.sel(sel),.out(out[7]));
+    mux2to1 mux8(.in0(in0[8]),.in1(in1[8]),.sel(sel),.out(out[8]));
+    mux2to1 mux9(.in0(in0[9]),.in1(in1[9]),.sel(sel),.out(out[9]));
+    mux2to1 mux10(.in0(in0[10]),.in1(in1[10]),.sel(sel),.out(out[10]));
+    mux2to1 mux11(.in0(in0[11]),.in1(in1[11]),.sel(sel),.out(out[11]));
+    mux2to1 mux12(.in0(in0[12]),.in1(in1[12]),.sel(sel),.out(out[12]));
+    mux2to1 mux13(.in0(in0[13]),.in1(in1[13]),.sel(sel),.out(out[13]));
+    mux2to1 mux14(.in0(in0[14]),.in1(in1[14]),.sel(sel),.out(out[14]));
+    mux2to1 mux15(.in0(in0[15]),.in1(in1[15]),.sel(sel),.out(out[15]));
+    mux2to1 mux16(.in0(in0[16]),.in1(in1[16]),.sel(sel),.out(out[16]));
+    mux2to1 mux17(.in0(in0[17]),.in1(in1[17]),.sel(sel),.out(out[17]));
+    mux2to1 mux18(.in0(in0[18]),.in1(in1[18]),.sel(sel),.out(out[18]));
+    mux2to1 mux19(.in0(in0[19]),.in1(in1[19]),.sel(sel),.out(out[19]));
+    mux2to1 mux20(.in0(in0[20]),.in1(in1[20]),.sel(sel),.out(out[20]));
+    mux2to1 mux21(.in0(in0[21]),.in1(in1[21]),.sel(sel),.out(out[21]));
+    mux2to1 mux22(.in0(in0[22]),.in1(in1[22]),.sel(sel),.out(out[22]));
+    mux2to1 mux23(.in0(in0[23]),.in1(in1[23]),.sel(sel),.out(out[23]));
+    mux2to1 mux24(.in0(in0[24]),.in1(in1[24]),.sel(sel),.out(out[24]));
+    mux2to1 mux25(.in0(in0[25]),.in1(in1[25]),.sel(sel),.out(out[25]));
+    mux2to1 mux26(.in0(in0[26]),.in1(in1[26]),.sel(sel),.out(out[26]));
+    mux2to1 mux27(.in0(in0[27]),.in1(in1[27]),.sel(sel),.out(out[27]));
+    mux2to1 mux28(.in0(in0[28]),.in1(in1[28]),.sel(sel),.out(out[28]));
+    mux2to1 mux29(.in0(in0[29]),.in1(in1[29]),.sel(sel),.out(out[29]));
+    mux2to1 mux30(.in0(in0[30]),.in1(in1[30]),.sel(sel),.out(out[30]));
+    mux2to1 mux31(.in0(in0[31]),.in1(in1[31]),.sel(sel),.out(out[31]));
+
+endmodule

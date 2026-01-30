@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1731489662" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/processor_top.dcp">
+  <File Type="PA-TCL" Name="synthesisable_top.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="synthesisable_top_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="synthesisable_top_reports.tcl"/>
+  <File Type="RDS-RDS" Name="synthesisable_top.vds"/>
+  <File Type="RDS-UTIL" Name="synthesisable_top_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="synthesisable_top_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="synthesisable_top.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="synthesisable_top_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="synthesisable_top_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/32bitmux.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/5bitmux.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/AND_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/AND_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/AND_OP_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/AND_OP_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/FIVE_BIT_ADDER.V">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/files_for_finalalu/FIVE_BIT_ADDER.V"/>
+        <Attr Name="ImportTime" Val="1727839889"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/new/FULLADDER.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/new/FULLADDER.v"/>
+        <Attr Name="ImportTime" Val="1727840663"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/HAM_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/files_for_finalalu/HAM_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727841144"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/LEFT_SHIT.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/LEFT_SHIT.v"/>
+        <Attr Name="ImportTime" Val="1727837431"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/LUI.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/files_for_finalalu/LUI.v"/>
+        <Attr Name="ImportTime" Val="1727838714"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/new/NOR_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836710"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/new/NOR_OP_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727836424"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/NOT_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/NOT_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/NOT_OP_32bits.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/NOT_OP_32bits.v"/>
+        <Attr Name="ImportTime" Val="1727836004"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/OR_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/OR_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/OR_OP_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/OR_OP_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727836004"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSA_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/RSA_OP.v"/>
+        <Attr Name="ImportTime" Val="1727837610"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSL_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/RSL_OP.v"/>
+        <Attr Name="ImportTime" Val="1727837615"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v"/>
+        <Attr Name="ImportTime" Val="1727840104"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SLT_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/files_for_finalalu/SLT_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727839963"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/SUB_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/SUB_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727836004"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/new/THREE_BIT_ADDER.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/new/THREE_BIT_ADDER.v"/>
+        <Attr Name="ImportTime" Val="1727840661"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/new/TWO_BIT_ADDER.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/new/TWO_BIT_ADDER.v"/>
+        <Attr Name="ImportTime" Val="1727840662"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/XOR_OP.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/XOR_OP.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/XOR_OP_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/XOR_OP_32bit.v"/>
+        <Attr Name="ImportTime" Val="1727836004"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/alu_32bit.v"/>
+        <Attr Name="ImportTime" Val="1728987993"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla32bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/Downloads/cla32bit.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla4bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/Downloads/cla4bit.v"/>
+        <Attr Name="ImportTime" Val="1727836003"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/clock_divider.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/comparator_32bit.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/ham.V">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/files_for_finalalu/ham.V"/>
+        <Attr Name="ImportTime" Val="1727841063"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/hardwired_control.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/new/hardwired_control.v"/>
+        <Attr Name="ImportTime" Val="1728707524"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/new/independent_register.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/new/independent_register.v"/>
+        <Attr Name="ImportTime" Val="1727630124"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/mux2to1.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/8bitalu/mux2to1.v"/>
+        <Attr Name="ImportTime" Val="1727837329"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/mux32bit3to1.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/nextadd.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/sources_1/imports/new/reg_bank.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../COA_ISA_CONTROL_UNIT/COA_ISA_CONTROL_UNIT.srcs/sources_1/imports/sources_1/imports/new/reg_bank.v"/>
+        <Attr Name="ImportTime" Val="1729009656"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/synthesisable_top.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/inst.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/data.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/simulation_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="synthesisable_top"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/timing.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/timing.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="blk_mem_gen_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="blk_mem_gen_0"/>
+</GenRun>

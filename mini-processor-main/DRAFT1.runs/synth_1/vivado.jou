@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Nov 13 14:51:06 2024
+# Process ID: 4076
+# Current directory: C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1
+# Command line: vivado.exe -log synthesisable_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source synthesisable_top.tcl
+# Log file: C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/synthesisable_top.vds
+# Journal file: C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1\vivado.jou
+# Running On        :LAPTOP-KRIMC4HR
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16890 MB
+# Swap memory       :10362 MB
+# Total Virtual     :27253 MB
+# Available Virtual :5498 MB
+#-----------------------------------------------------------
+source synthesisable_top.tcl -notrace

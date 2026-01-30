@@ -1,0 +1,487 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Nov 13 14:51:06 2024
+# Process ID: 4076
+# Current directory: C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1
+# Command line: vivado.exe -log synthesisable_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source synthesisable_top.tcl
+# Log file: C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/synthesisable_top.vds
+# Journal file: C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1\vivado.jou
+# Running On        :LAPTOP-KRIMC4HR
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16890 MB
+# Swap memory       :10362 MB
+# Total Virtual     :27253 MB
+# Available Virtual :5498 MB
+#-----------------------------------------------------------
+source synthesisable_top.tcl -notrace
+Command: read_checkpoint -incremental {C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/utils_1/imports/synth_1/processor_top.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/utils_1/imports/synth_1/processor_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top synthesisable_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+WARNING: [Vivado_Tcl 4-1809] The reference checkpoint is from an old version of Vivado; A full resynthesis flow will be run
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Device 21-9227] Part: xc7a100tcsg324-1 does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 7436
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1393.480 ; gain = 447.469
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'synthesisable_top' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/synthesisable_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'clock_divider' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/clock_divider.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'clock_divider' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/clock_divider.v:22]
+INFO: [Synth 8-6157] synthesizing module 'mux5bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/5bitmux.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mux2to1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/mux2to1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'mux2to1' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/mux2to1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'mux5bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/5bitmux.v:23]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/reg_bank.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/reg_bank.v:1]
+INFO: [Synth 8-6157] synthesizing module 'alu_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ADD_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla32bit.v:3]
+INFO: [Synth 8-6157] synthesizing module 'carry_lookhead' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla4bit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'carry_lookhead' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla4bit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ADD_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/Downloads/cla32bit.v:3]
+INFO: [Synth 8-6157] synthesizing module 'SUB_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/SUB_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'COMPLIMENT_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v:21]
+INFO: [Synth 8-6157] synthesizing module 'NOT_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/NOT_OP_32bits.v:23]
+INFO: [Synth 8-6157] synthesizing module 'NOT_OP' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/NOT_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'NOT_OP' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/NOT_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'NOT_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/NOT_OP_32bits.v:23]
+WARNING: [Synth 8-7071] port 'B' of module 'NOT_OP_32bit' is unconnected for instance 'n1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v:27]
+WARNING: [Synth 8-7023] instance 'n1' of module 'NOT_OP_32bit' has 3 connections declared, but only 2 given [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v:27]
+INFO: [Synth 8-6155] done synthesizing module 'COMPLIMENT_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/COMPLIMENT.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'SUB_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/SUB_32bit.v:23]
+WARNING: [Synth 8-7071] port 'Cout' of module 'SUB_32bit' is unconnected for instance 'alu1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v:36]
+WARNING: [Synth 8-7023] instance 'alu1' of module 'SUB_32bit' has 4 connections declared, but only 3 given [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v:36]
+INFO: [Synth 8-6157] synthesizing module 'AND_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/AND_OP_32bit.v:22]
+INFO: [Synth 8-6157] synthesizing module 'AND_OP' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/AND_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'AND_OP' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/AND_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'AND_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/AND_OP_32bit.v:22]
+INFO: [Synth 8-6157] synthesizing module 'OR_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/OR_OP_32bit.v:22]
+INFO: [Synth 8-6157] synthesizing module 'OR_OP' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/OR_OP.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'OR_OP' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/OR_OP.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'OR_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/OR_OP_32bit.v:22]
+INFO: [Synth 8-6157] synthesizing module 'XOR_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/XOR_OP_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'XOR_OP' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/XOR_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'XOR_OP' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/XOR_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'XOR_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/XOR_OP_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'NOR_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'NOR_OP' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'NOR_OP' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'NOR_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/NOR_OP_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'LSL_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/LEFT_SHIT.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'LSL_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/LEFT_SHIT.v:23]
+INFO: [Synth 8-6157] synthesizing module 'RSL_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSL_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'RSL_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSL_OP.v:23]
+INFO: [Synth 8-6157] synthesizing module 'RSA_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSA_OP.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'RSA_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/RSA_OP.v:23]
+INFO: [Synth 8-6157] synthesizing module 'INC_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v:21]
+WARNING: [Synth 8-7071] port 'cout' of module 'ADD_32bit' is unconnected for instance 'A1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v:27]
+WARNING: [Synth 8-7023] instance 'A1' of module 'ADD_32bit' has 4 connections declared, but only 3 given [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v:27]
+INFO: [Synth 8-6155] done synthesizing module 'INC_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/INC_OP.v:21]
+INFO: [Synth 8-6157] synthesizing module 'DEC_OP_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v:23]
+WARNING: [Synth 8-7071] port 'Cout' of module 'SUB_32bit' is unconnected for instance 's1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v:29]
+WARNING: [Synth 8-7023] instance 's1' of module 'SUB_32bit' has 4 connections declared, but only 3 given [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v:29]
+INFO: [Synth 8-6155] done synthesizing module 'DEC_OP_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/8bitalu/DEC_OP.v:23]
+INFO: [Synth 8-6157] synthesizing module 'SLT_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SLT_32bit.v:24]
+INFO: [Synth 8-6155] done synthesizing module 'SLT_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SLT_32bit.v:24]
+INFO: [Synth 8-6157] synthesizing module 'SGT_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v:28]
+WARNING: [Synth 8-7071] port 'Cout' of module 'SUB_32bit' is unconnected for instance 'subtractor' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v:37]
+WARNING: [Synth 8-7023] instance 'subtractor' of module 'SUB_32bit' has 4 connections declared, but only 3 given [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v:37]
+INFO: [Synth 8-6155] done synthesizing module 'SGT_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/SGT.v:28]
+INFO: [Synth 8-6157] synthesizing module 'LUI_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/LUI.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'LUI_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/LUI.v:2]
+INFO: [Synth 8-6157] synthesizing module 'HAM_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/HAM_32bit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'HAM' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/ham.V:22]
+INFO: [Synth 8-6157] synthesizing module 'FULLADDER' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/FULLADDER.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'FULLADDER' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/FULLADDER.v:23]
+INFO: [Synth 8-6157] synthesizing module 'TWO_BIT_ADDER' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/TWO_BIT_ADDER.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'TWO_BIT_ADDER' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/TWO_BIT_ADDER.v:23]
+INFO: [Synth 8-6157] synthesizing module 'THREE_BIT_ADDER' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/THREE_BIT_ADDER.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'THREE_BIT_ADDER' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/THREE_BIT_ADDER.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'HAM' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/ham.V:22]
+INFO: [Synth 8-6157] synthesizing module 'FIVE_BIT_ADDER' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/FIVE_BIT_ADDER.V:3]
+INFO: [Synth 8-6155] done synthesizing module 'FIVE_BIT_ADDER' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/FIVE_BIT_ADDER.V:3]
+INFO: [Synth 8-6155] done synthesizing module 'HAM_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/files_for_finalalu/HAM_32bit.v:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v:54]
+INFO: [Synth 8-6155] done synthesizing module 'alu_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/alu_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mux32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/32bitmux.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mux32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/32bitmux.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mux32bit3to1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/mux32bit3to1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'mux32bit3to1' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/mux32bit3to1.v:23]
+INFO: [Synth 8-6157] synthesizing module 'independent_register' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/independent_register.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'independent_register' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/imports/sources_1/new/independent_register.v:23]
+INFO: [Synth 8-6157] synthesizing module 'next_address_calculator' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/nextadd.v:23]
+INFO: [Synth 8-6157] synthesizing module 'comparator_32bit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/comparator_32bit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'comparator_32bit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/comparator_32bit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'next_address_calculator' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/nextadd.v:23]
+WARNING: [Synth 8-689] width (5) of port connection 'rs' does not match port width (32) of module 'next_address_calculator' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/synthesisable_top.v:124]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/.Xil/Vivado-4076-LAPTOP-KRIMC4HR/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/.Xil/Vivado-4076-LAPTOP-KRIMC4HR/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/.Xil/Vivado-4076-LAPTOP-KRIMC4HR/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_1' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/.Xil/Vivado-4076-LAPTOP-KRIMC4HR/realtime/blk_mem_gen_1_stub.v:6]
+WARNING: [Synth 8-689] width (4) of port connection 'wea' does not match port width (1) of module 'blk_mem_gen_1' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/synthesisable_top.v:145]
+INFO: [Synth 8-6157] synthesizing module 'control_unit' [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/new/hardwired_control.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/new/hardwired_control.v:108]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/new/hardwired_control.v:240]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/new/hardwired_control.v:83]
+INFO: [Synth 8-6155] done synthesizing module 'control_unit' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/imports/sources_1/new/hardwired_control.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'synthesisable_top' (0#1) [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/sources_1/new/synthesisable_top.v:1]
+WARNING: [Synth 8-7129] Port instruction[25] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[24] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[23] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[22] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[21] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[20] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[19] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[18] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[17] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[16] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[15] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[14] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[13] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[12] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[11] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[10] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[9] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[8] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[7] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[6] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[5] in module next_address_calculator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[4] in module next_address_calculator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[3] in module next_address_calculator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[2] in module next_address_calculator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[7] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[6] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[5] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[4] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[3] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[2] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[1] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[0] in module HAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[31] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[30] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[29] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[28] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[27] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[26] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[25] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[24] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[23] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[22] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[21] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[20] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[19] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[18] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[17] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[16] in module LUI_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B in module NOT_OP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[31] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[30] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[29] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[28] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[27] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[26] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[25] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[24] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[23] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[22] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[21] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[20] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[19] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[18] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[17] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[16] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[15] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[14] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[13] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[12] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[11] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[10] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[9] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[8] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[7] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[6] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[5] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[4] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[3] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[2] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[1] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[0] in module NOT_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[31] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[30] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[29] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[28] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[27] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[26] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[25] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[24] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[23] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[22] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[21] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[20] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[19] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[18] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[17] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[16] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[15] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[14] in module DEC_OP_32bit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port B[13] in module DEC_OP_32bit is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1514.520 ; gain = 568.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1514.520 ; gain = 568.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1514.520 ; gain = 568.508
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 1514.520 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'data_memory'
+Finished Parsing XDC File [c:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'data_memory'
+Parsing XDC File [c:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'instruction_cache'
+Finished Parsing XDC File [c:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'instruction_cache'
+Parsing XDC File [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/constrs_1/new/timing.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/constrs_1/new/timing.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.srcs/constrs_1/new/timing.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/synthesisable_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/synthesisable_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1560.762 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1560.762 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:20 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:20 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for data_memory. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for instruction_cache. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:20 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'control_unit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                          0000001 |                              000
+                   FETCH |                          0000010 |                              001
+                  DECODE |                          0000100 |                              010
+                    HALT |                          0001000 |                              101
+                    CONT |                          0010000 |                              110
+                  MEMORY |                          0100000 |                              011
+              WRITE_BACK |                          1000000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'control_unit'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:21 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 696   
+	   3 Input      1 Bit         XORs := 29    
++---Registers : 
+	               32 Bit    Registers := 21    
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   7 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 2     
+	   7 Input    4 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 20    
+	  18 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 19    
+	  10 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:33 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------+-------------+---------------+----------------+
+|Module Name  | RTL Object  | Depth x Width | Implemented As | 
++-------------+-------------+---------------+----------------+
+|control_unit | alufunction | 32x4          | LUT            | 
++-------------+-------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:41 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:42 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:43 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_0 |         1|
+|2     |blk_mem_gen_1 |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |blk_mem_gen |     2|
+|3     |BUFG        |     2|
+|4     |CARRY4      |    11|
+|5     |LUT1        |     1|
+|6     |LUT2        |    27|
+|7     |LUT3        |    48|
+|8     |LUT4        |    72|
+|9     |LUT5        |   217|
+|10    |LUT6        |   531|
+|11    |MUXF7       |   128|
+|12    |MUXF8       |    64|
+|13    |FDCE        |     6|
+|14    |FDPE        |     1|
+|15    |FDRE        |   596|
+|16    |FDSE        |    17|
+|17    |IBUF        |     3|
+|18    |OBUF        |    16|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 248 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:46 . Memory (MB): peak = 1560.762 ; gain = 568.508
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:49 . Memory (MB): peak = 1560.762 ; gain = 614.750
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1560.762 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 203 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1560.762 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 8aee0895
+INFO: [Common 17-83] Releasing license: Synthesis
+109 Infos, 114 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1560.762 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Lenovo/Documents/5th semester/processor_mini/mini-processor-main/DRAFT1.runs/synth_1/synthesisable_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file synthesisable_top_utilization_synth.rpt -pb synthesisable_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 13 14:52:18 2024...
